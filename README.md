@@ -13,3 +13,9 @@ just build
 ```
 just run tests/helloworld.b
 ```
+
+## Test
+
+```
+just test
+```
